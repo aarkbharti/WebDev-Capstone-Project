@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie Express - Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header class="site-header">
+        <div class="logo">Foodie Express</div>
+        <nav class="primary-nav">
+            <ul>
+                <li><a href="#" aria-label="Home page">Home</a></li>
+                <li><a href="#" class="active">Menu</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="cart-button" aria-label="View shopping cart">
+            <span class="icon">🛒</span> Cart (3)
+        </button>
+    </header>
+
+    <main id="main-content">
+        <section class="hero-banner">
+            <div class="hero-content">
+                <h1>Taste the City, Delivered to You.</h1>
+                <p class="tagline">Explore thousands of restaurants and dishes near you.</p>
+                <form class="search-form">
+                    <input type="text" placeholder="Search for dishes or restaurants..." aria-label="Search food or restaurants" required>
+                    <button type="submit" class="cta-button">Search</button>
+                </form>
+            </div>
+            
+        </section>
+
+        <section class="category-filters">
+            <h2>Browse Categories</h2>
+            <div class="filter-list">
+                <button class="filter-chip active">Pizza</button>
+                <button class="filter-chip">Burgers</button>
+                <button class="filter-chip">Sushi</button>
+                <button class="filter-chip">Salads</button>
+                <button class="filter-chip">Dessert</button>
+                <button class="filter-chip">Drinks</button>
+            </div>
+        </section>
+
+        <section class="featured-restaurants">
+            <h2>🔥 Featured Restaurants Near You</h2>
+            <div class="restaurant-grid">
+                <article class="restaurant-card">
+                    <img src="https://b.zmtcdn.com/data/pictures/chains/3/19446003/4725afb1cb09f6737189c1be5143864e.jpg?fit=around|960:500&crop=960:500;*,*" alt="A freshly baked pizza with pepperoni" loading="lazy">
+                    <div class="card-content">
+                        <h3>The Italian Slice</h3>
+                        <p class="cuisine">Italian, Pizza, Pasta</p>
+                        <div class="rating">⭐️ 4.7 (500+)</div>
+                        <div class="delivery-info">30-40 min • Free delivery</div>
+                    </div>
+                </article>
+
+                <article class="restaurant-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe87_GYXKRFPGyacj7HQEWHAn43PQDVmyOZw&s" alt="A classic cheeseburger with fries" loading="lazy">
+                    <div class="card-content">
+                        <h3>Burger Blitz</h3>
+                        <p class="cuisine">American, Fast Food</p>
+                        <div class="rating">⭐️ 4.5 (800+)</div>
+                        <div class="delivery-info">20-30 min • Free delivery</div>
+                    </div>
+                </article>
+
+                <article class="restaurant-card">
+                    <img src="https://www.justonecookbook.com/wp-content/uploads/2020/01/Sushi-Rolls-Maki-Sushi-%E2%80%93-Hosomaki-1106-II.jpg" alt="Assorted sushi rolls presented neatly" loading="lazy">
+                    <div class="card-content">
+                        <h3>Kyoto Garden Sushi</h3>
+                        <p class="cuisine">Japanese, Sushi, Rolls</p>
+                        <div class="rating">⭐️ 4.9 (2k+)</div>
+                        <div class="delivery-info">45-55 min • Free delivery</div>
+                    </div>
+                </article>
+
+                <article class="restaurant-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEyCMoWDQibIAbAOrdGghPN3df0ItePuj80A&s" alt="Three authentic street tacos with toppings" loading="lazy">
+                    <div class="card-content">
+                        <h3>El Fuego Taqueria</h3>
+                        <p class="cuisine">Mexican, Tacos</p>
+                        <div class="rating">⭐️ 4.6 (1.2k+)</div>
+                        <div class="delivery-info">25-35 min • Free delivery</div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact-form-section">
+            <h2>Get Exclusive Offers</h2>
+            <p>Sign up for our newsletter and get 10% off your next order!</p>
+            <form class="signup-form">
+                <label for="email-signup" class="visually-hidden">Email Address</label>
+                <input type="email" id="email-signup" name="email" placeholder="Enter your email address" required>
+                <button type="submit" class="cta-button signup-button">Sign Up Now</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-section about-us">
+                <h4>Foodie Express</h4>
+                <p>The fastest way to get your favorite meal delivered.</p>
+            </div>
+            <div class="footer-section links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Visit us on Facebook">📘</a>
+                    <a href="#" aria-label="Visit us on Instagram">📸</a>
+                    <a href="#" aria-label="Visit us on Twitter">🐦</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2025 Foodie Express, Inc. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
